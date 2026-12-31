@@ -2,5 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url><loc>https://rominapiano.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://rominapiano.com/"/><xhtml:link rel="alternate" hreflang="fa" href="https://rominapiano.com/fa/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://rominapiano.com/"/></url>
 <url><loc>https://rominapiano.com/fa/</loc><xhtml:link rel="alternate" hreflang="en" href="https://rominapiano.com/"/><xhtml:link rel="alternate" hreflang="fa" href="https://rominapiano.com/fa/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://rominapiano.com/"/></url>
-<url><loc>https://rominapiano.com/piano-lessons-for-persian-speakers/</loc></url>
+<url><loc>https://rominapiano.com/online-piano-lessons/</loc></url>
+<url><loc>https://rominapiano.com/first-online-piano-lesson/</loc><xhtml:link rel="alternate" hreflang="en" href="https://rominapiano.com/first-online-piano-lesson/"/><xhtml:link rel="alternate" hreflang="fa" href="https://rominapiano.com/fa/first-online-piano-lesson/"/></url>
+<url><loc>https://rominapiano.com/fa/first-online-piano-lesson/</loc><xhtml:link rel="alternate" hreflang="en" href="https://rominapiano.com/first-online-piano-lesson/"/><xhtml:link rel="alternate" hreflang="fa" href="https://rominapiano.com/fa/first-online-piano-lesson/"/></url>
 </urlset>
