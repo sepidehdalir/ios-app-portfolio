@@ -1,0 +1,25 @@
+{
+  "redirects": [
+    {
+      "source": "/piano-lessons-for-persian-speakers",
+      "destination": "/online-piano-lessons/",
+      "statusCode": 301
+    },
+    {
+      "source": "/piano-lessons-for-persian-speakers/",
+      "destination": "/online-piano-lessons/",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
+  ]
+}
