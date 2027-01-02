@@ -1,10 +1,12 @@
 # Dateborne: Photo Date Editor
 
+**Availability verified — January 1, 2027:** Dateborne is listed on the [US App Store](https://apps.apple.com/us/app/dateborne-photo-date-editor/id6824757205) for iPhone and iPad. Earlier dated review and test records below are preserved as historical evidence.
+
 Give family photos and film scans their own moment. Import a JPEG or HEIC still, choose an explicit capture date and fixed UTC offset, create a separate copy, then read back the embedded dates before sharing.
 
 [Product and support](https://sepidehdalir.github.io/dateborne/) · [Public case study](https://github.com/sepidehdalir/dateborne) · [Privacy policy](https://sepidehdalir.github.io/dateborne/privacy.html)
 
-**Current status — October 20, 2026:** App 1.0 (1) rejected under Guideline 4.3(a) on October 20, 2026; Lifetime Pro Ready for Review. Recovery in progress; no new binary resubmission, approval or release. Earlier submission and QA milestones are historical; no new recovery-test pass is claimed. First app-specific clarification sent October20,2026; concrete feedback pending. No binary resubmission.
+**Historical release checkpoint — October 20, 2026:** App 1.0 (1) rejected under Guideline 4.3(a) on October 20, 2026; Lifetime Pro Ready for Review. Recovery in progress; no new binary resubmission, approval or release. Earlier submission and QA milestones are historical; no new recovery-test pass is claimed. First app-specific clarification sent October20,2026; concrete feedback pending. No binary resubmission.
 
 <img src="https://raw.githubusercontent.com/sepidehdalir/dateborne/main/assets/phone-01.png" width="250" alt="Dateborne: Give memories their moment"><img src="https://raw.githubusercontent.com/sepidehdalir/dateborne/main/assets/phone-02.png" width="250" alt="Choose explicit date and UTC offset"><img src="https://raw.githubusercontent.com/sepidehdalir/dateborne/main/assets/phone-03.png" width="250" alt="Read the exported embedded date">
 
