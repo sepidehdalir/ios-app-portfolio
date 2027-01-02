@@ -1,5 +1,7 @@
 # Interval Plain: Routine Timer
 
+**Availability verified — January 1, 2027:** Interval Plain 1.0.1 is listed on the [US App Store](https://apps.apple.com/us/app/interval-plain-routine-timer/id6823398938) for iPhone and iPad. Earlier dated review and test records below are preserved as historical evidence.
+
 **Your routine. Today’s time.** Fit a saved routine to available minutes and seconds while keeping chosen stages unchanged.
 
 Set flexible-stage minimums, inspect every original/fitted duration, see unused seconds or an infeasible minimum, share actual timing text and recover the fitted sequence paused. The original routine remains intact. Time fitting and one reusable routine are free; optional Lifetime Pro adds a named library, duplication and ordering.
