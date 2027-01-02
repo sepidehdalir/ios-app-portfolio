@@ -1,8 +1,10 @@
 # HemCard: Clothing Measurements
 
+**Availability verified — January 1, 2027:** HemCard 1.0.1 is listed on the [US App Store](https://apps.apple.com/us/app/hemcard-clothing-measurements/id6824264421) for iPhone and iPad. Earlier dated review and test records below are preserved as historical evidence.
+
 Manual garment photo cards and matching listing text for clothing resellers. Enter values from your own tape, preview the card and share image/text files together.
 
-**Current review — October 19, 2026:** app version Rejected under4.3(a); Lifetime Pro Ready for Review. An app-specific clarification with a free reviewer path was sent and verified in App Store Connect, requesting the particular comparator/overlap and concrete safety, security or quality reproduction. No corrected binary, resubmission, approval or release is claimed.
+**Historical review checkpoint — October 19, 2026:** app version Rejected under4.3(a); Lifetime Pro Ready for Review. An app-specific clarification with a free reviewer path was sent and verified in App Store Connect, requesting the particular comparator/overlap and concrete safety, security or quality reproduction. No corrected binary, resubmission, approval or release is claimed.
 
 [Public showcase](https://github.com/sepidehdalir/hemcard) · [Product/support](https://sepidehdalir.github.io/hemcard/) · [Privacy](https://sepidehdalir.github.io/hemcard/privacy.html)
 
