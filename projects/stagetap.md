@@ -2,9 +2,11 @@
 
 # StageTap: Theatre Sound Cues
 
+**Availability verified — January 1, 2027:** StageTap 1.0.1 is listed on the [US App Store](https://apps.apple.com/us/app/stagetap-theatre-sound-cues/id6825117733) for iPhone and iPad. Earlier dated review and test records below are preserved as historical evidence.
+
 **Give every sound its moment.** A native iPhone and iPad workspace for small school and community-theatre rehearsals. Prepare owned local audio, read operator notes and deliberately fire one sound at a time.
 
-Status — October21,2026: **submitted at12:47PDT. App1.0(1) and Lifetime Pro both Waiting for Review; V1 frozen. Not released.** Apple accepted identity6825117733. TestFlight is skipped by publisher instruction. The publisher confirmed the real-audio/ZIP and Apple Sandbox Pro workflows. Signed Universal archive/export, fifteen App Store campaign uploads and approved privacy publication are complete. Apple validation and upload passed at12:31PDT. Build1 processed, selected and submitted with Lifetime Pro. Apple receipt45f34265-959d-4cca-8977-b4fc9a49bcc2.
+Historical release checkpoint — October21,2026: **submitted at12:47PDT. App1.0(1) and Lifetime Pro both Waiting for Review; V1 frozen. Not released.** Apple accepted identity6825117733. TestFlight is skipped by publisher instruction. The publisher confirmed the real-audio/ZIP and Apple Sandbox Pro workflows. Signed Universal archive/export, fifteen App Store campaign uploads and approved privacy publication are complete. Apple validation and upload passed at12:31PDT. Build1 processed, selected and submitted with Lifetime Pro. Apple receipt45f34265-959d-4cca-8977-b4fc9a49bcc2.
 
 [Product and case study](https://sepidehdalir.github.io/stagetap/) · [Support and original demo show](https://sepidehdalir.github.io/stagetap/support.html) · [Privacy](https://sepidehdalir.github.io/stagetap/privacy.html) · [Showcase repository](https://github.com/sepidehdalir/stagetap)
 
@@ -19,7 +21,7 @@ Status — October21,2026: **submitted at12:47PDT. App1.0(1) and Lifetime Pro bo
 - SwiftUI, AVAudioPlayer and AVAudioSession with a separate tested transport state machine, rapid-tap cooldown and stale-callback tokens. Stop holds the cue; natural completion and Fade & next advance. Rehearsal repeats the selected cue. Interruptions and disconnected output require manual rearming.
 - Native full decoding of WAV/AIFF/MP3/M4A before adoption; streamed hashes, bounded copies, atomic manifests, staging and recoverable show Trash.
 - Portable ZIP STORE backups contain cue names, notes, settings and original encoded audio. CRC, path, schema, bounds, SHA256 and audio validation precede restoration with fresh identities.
-- Free one show, ten cues and full backup. StoreKit2 Lifetime Pro expands to ten shows, one hundred cues per show and ten setting templates; attach audio separately. No subscription.
+- Current free allowance: one show with up to five new cues and full portable backup; existing shows containing up to ten cues remain usable, editable and eligible for backup and restore. StoreKit2 Lifetime Pro expands to ten shows, one hundred cues per show and ten setting templates; attach audio separately. No subscription.
 - Universal iOS/iPadOS15 target with Xcode26.5. Actual execution evidence starts at17 because no15runtime is available. Dedicated iPad workspace and original campaigns preserve authentic native UI.
 - No developer backend, tracking or analytics upload; Apple manages purchases. Cloud Files destinations and device backups follow the user’s provider/settings.
 
